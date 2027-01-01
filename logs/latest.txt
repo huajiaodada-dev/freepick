@@ -1,4 +1,4 @@
-版本 v0.6.49 上传时间 2027-01-02 06:24:28 触发 打开APP
+版本 v0.6.51 上传时间 2027-01-02 06:25:13 触发 打开APP
 ---- freepick-crash.txt 尾部 ----
 [2027-01-02 01:16:15.475] 未捕获异常 thread=main
 java.lang.AbstractMethodError: abstract method "void com.google.android.gms.tasks.OnSuccessListener.onSuccess(java.lang.Object)"
@@ -14,11 +14,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 
 
 ---- freepick-log.txt 尾部 ----
-）：若在非本模式战斗中，先点左上暂停退出回大厅
-[2027-01-02 05:22:54.767] 抢环聊天设置此前已成功设置一次，本次启动跳过设置直接监听抢房
-[2027-01-02 05:22:54.768] 抢环识别方案：纯视觉 ML Kit OCR+无障碍点击（不做模板匹配/灰度预处理，不读内存不逆向）
-[2027-01-02 05:22:54.769] 抢环状态机重置（开始运行）难度5-15 连点=false 上限=不限
-[2027-01-02 05:22:55.642] 悬浮窗已重挂置顶（进游戏前台）
+2 05:22:55.642] 悬浮窗已重挂置顶（进游戏前台）
 [2027-01-02 05:22:55.747] 抢环 识别到桌面/非游戏界面，重新拉起游戏 com.xjskp.gztv1.hnsc（第1/3次），等登录/大厅后继续
 [2027-01-02 05:22:55.748] 调试：抢环[TO_CHANNEL] 已进房0次 完成0局 最近抢到难度- 设定难度5-15 | OCR：05:22 / &A花椒-似水流年军团专用 v0.6.45 / 角包:緣,花椒 / 无障碍服务:已连接V / 悬淳窗权限:已允许v / 抢环●运行中 / 首次设置► / 11 | 动作：不在主界面，强制返回主界面后再进行下一步 | 耗时 本轮979ms OCR652ms
 [2027-01-02 05:22:56.035] 战斗退出解除（强制回大厅已确认主界面）
@@ -1075,3 +1071,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 [2027-01-02 06:23:04.501] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
 [2027-01-02 06:23:58.968] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
 [2027-01-02 06:23:58.970] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
+[2027-01-02 06:24:28.687] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=false 服务已绑定=false 运行中=false
+[2027-01-02 06:24:28.716] 悬浮窗挂载成功（来源=打开APP，applicationContext 持有，看门狗自愈）
+[2027-01-02 06:24:29.019] GitHub 更新检查（huajiaodada-dev/freepick）：Latest(tag=v0.6.49)
+[2027-01-02 06:24:31.913] 日志已自动上传 GitHub logs/latest.txt（打开APP）
