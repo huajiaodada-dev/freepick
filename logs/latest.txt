@@ -1,4 +1,4 @@
-版本 v0.6.46 上传时间 2027-01-02 05:34:22 触发 打开APP
+版本 v0.6.46 上传时间 2027-01-02 05:34:31 触发 打开APP
 ---- freepick-crash.txt 尾部 ----
 [2027-01-02 01:16:15.475] 未捕获异常 thread=main
 java.lang.AbstractMethodError: abstract method "void com.google.android.gms.tasks.OnSuccessListener.onSuccess(java.lang.Object)"
@@ -14,9 +14,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 
 
 ---- freepick-log.txt 尾部 ----
-2027-01-02 05:09:19.790] 调试：抢环[TO_CHANNEL] 已进房0次 完成0局 最近抢到难度- 设定难度5-15 | OCR：「西诺的先锋官绚 / 历练大厅 / 排行榜 / 研究所 / 「商城 角色 / 查春新区域 / 核心 / 赛季英雄录 | 动作：点历练大厅 | 耗时 本轮313ms OCR148ms
-[2027-01-02 05:09:20.755] 画面指纹跳帧：跳过1帧相同画面 OCR
-[2027-01-02 05:09:20.978] 调试：抢环[TO_CHANNEL] 已进房0次 完成0局 最近抢到难度- 设定难度5-15 | OCR：的先锋官缘幽 / 历练大厅! / 排行榜 / 「商城 角色 / 研究所 / 恭喜商靖易在新序之愿中获得 / 查看新区域 / 核心 | 动作：点历练大厅 | 耗时 本轮285ms OCR166ms
+ 完成0局 最近抢到难度- 设定难度5-15 | OCR：的先锋官缘幽 / 历练大厅! / 排行榜 / 「商城 角色 / 研究所 / 恭喜商靖易在新序之愿中获得 / 查看新区域 / 核心 | 动作：点历练大厅 | 耗时 本轮285ms OCR166ms
 [2027-01-02 05:09:22.558] 画面指纹跳帧：跳过2帧相同画面 OCR
 [2027-01-02 05:09:22.850] 抢环[TO_CHANNEL] 点击「历练大厅」(330,1261)
 [2027-01-02 05:09:22.853] 调试：抢环[TO_CHANNEL] 已进房0次 完成0局 最近抢到难度- 设定难度5-15 | OCR：「缘中幽诺的先锋 / 在新序之愿中获得弃兵银骑*240! / 历练大厅 / 排行榜 / 「商城 角色 / 研究所 / 查看新斩区域 / 核心 | 动作：点历练大厅 | 耗时 本轮351ms OCR199ms
@@ -1018,3 +1016,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 [2027-01-02 05:33:32.117] 切到非游戏前台（包名=com.oplus.screenshot）持续1秒：自动暂停，悬浮球变黄，切回游戏自动继续
 [2027-01-02 05:33:32.124] 脚本暂停（切到非游戏前台自动暂停，mode=grab）：状态保留，回游戏自动继续
 [2027-01-02 05:34:20.657] 无障碍服务已连接
+[2027-01-02 05:34:22.358] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 05:34:22.397] 悬浮窗挂载成功（来源=打开APP，applicationContext 持有，看门狗自愈）
+[2027-01-02 05:34:22.658] GitHub 更新检查（huajiaodada-dev/freepick）：Latest(tag=v0.6.46)
+[2027-01-02 05:34:25.767] 日志已自动上传 GitHub logs/latest.txt（打开APP）
