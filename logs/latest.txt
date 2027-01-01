@@ -1,4 +1,4 @@
-版本 v0.6.33 上传时间 2027-01-02 04:17:28 触发 打开APP
+版本 v0.6.34 上传时间 2027-01-02 04:18:21 触发 打开APP
 ---- freepick-crash.txt 尾部 ----
 [2027-01-02 01:16:15.475] 未捕获异常 thread=main
 java.lang.AbstractMethodError: abstract method "void com.google.android.gms.tasks.OnSuccessListener.onSuccess(java.lang.Object)"
@@ -14,10 +14,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 
 
 ---- freepick-log.txt 尾部 ----
-难度- 设定难度5-15 | OCR：说宝石*1 / 寰球征途招募消息 / 招募频道 / 深渊同行招募消息 / 军团频道 / 他人的中奖播报 / 军团频道 / 自身的中奖播报 | 动作：聊天设置滑动后停留识别完整行（每屏1.25秒） | 耗时 本轮310ms OCR164ms
-[2027-01-02 03:45:41.991] 抢环聊天设置行判定「深渊同行招募消息」 状态=关 保留=false 完整行=true 标题y=-0.0% 说明y=37.2% 说明字高33/大字基准46 开关(977,1002) 取色关绿0%棕63% 判定=已关不动
-[2027-01-02 03:45:41.992] 抢环聊天设置行判定「他人的中奖播报」 状态=关 保留=false 完整行=true 标题y=44.5% 说明y=46.8% 说明字高33/大字基准46 开关(970,1265) 取色关绿0%棕71% 判定=已关不动
-[2027-01-02 03:45:41.992] 抢环聊天设置行判定「自身的中奖播报」 状态=关 保留=false 完整行=true 标题y=51.0% 说明y=53.3% 说明字高33/大字基准46 开关(971,1448) 取色关绿0%棕62% 判定=已关不动
+态=关 保留=false 完整行=true 标题y=51.0% 说明y=53.3% 说明字高33/大字基准46 开关(971,1448) 取色关绿0%棕62% 判定=已关不动
 [2027-01-02 03:45:41.993] 抢环聊天设置行判定「军团女字公告」 状态=关 保留=false 完整行=true 标题y=57.5% 说明y=59.8% 说明字高33/大字基准46 开关(973,1629) 取色关绿0%棕65% 判定=已关不动
 [2027-01-02 03:45:41.993] 抢环聊天设置行判定「军团授票公告」 状态=关 保留=false 完整行=true 标题y=64.0% 说明y=66.3% 说明字高34/大字基准46 开关(971,1807) 取色关绿0%棕63% 判定=已关不动
 [2027-01-02 03:45:41.993] 抢环聊天设置行判定「他人的配置分享」 状态=关 保留=false 完整行=true 标题y=70.5% 说明y=72.8% 说明字高33/大字基准46 开关(970,1988) 取色关绿0%棕62% 判定=已关不动
@@ -1044,3 +1041,9 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 [2027-01-02 04:17:24.716] 悬浮面板 彻底关闭（模式=grab）：已停止
 [2027-01-02 04:17:24.724] 悬浮面板 点✕彻底关闭：已停止运行、移除悬浮窗、移除任务
 [2027-01-02 04:17:25.219] 本局已选重置（停止选牌）：子弹爆炸
+[2027-01-02 04:17:28.139] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 04:17:28.165] 悬浮窗挂载成功（来源=打开APP，applicationContext 持有，看门狗自愈）
+[2027-01-02 04:17:28.704] GitHub 更新检查（huajiaodada-dev/freepick）：Newer(release=Release(tag=v0.6.34, name=v0.6.34, notes=, pageUrl=https://github.com/huajiaodada-dev/freepick/releases/tag/v0.6.34, apkUrl=https://github.com/huajiaodada-dev/freepick/releases/download/v0.6.34/freepick-mvp.apk))
+[2027-01-02 04:17:31.158] 日志已自动上传 GitHub logs/latest.txt（打开APP）
+[2027-01-02 04:17:38.513] 更新 APK 下载完成：/storage/emulated/0/Android/data/com.han.freepick/files/update/freepick-update.apk 44177995字节
+[2027-01-02 04:18:19.544] 无障碍服务已连接
