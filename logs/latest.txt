@@ -1,4 +1,4 @@
-版本 v0.6.49 上传时间 2027-01-02 06:06:00 触发 打开APP
+版本 v0.6.49 上传时间 2027-01-02 06:24:28 触发 打开APP
 ---- freepick-crash.txt 尾部 ----
 [2027-01-02 01:16:15.475] 未捕获异常 thread=main
 java.lang.AbstractMethodError: abstract method "void com.google.android.gms.tasks.OnSuccessListener.onSuccess(java.lang.Object)"
@@ -14,20 +14,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 
 
 ---- freepick-log.txt 尾部 ----
-志已自动上传 GitHub logs/latest.txt（悬浮面板手动）
-[2027-01-02 05:15:47.929] 悬浮面板右上角✕ 彻底关闭（模式=grab）：已停止
-[2027-01-02 05:15:47.967] 悬浮面板右上角✕ 点✕彻底关闭：已停止运行、移除悬浮窗、移除任务
-[2027-01-02 05:15:52.300] 日志已自动上传 GitHub logs/latest.txt（停止时）
-[2027-01-02 05:22:49.518] 无障碍服务已连接
-[2027-01-02 05:22:50.931] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
-[2027-01-02 05:22:50.962] 悬浮窗挂载成功（来源=打开APP，applicationContext 持有，看门狗自愈）
-[2027-01-02 05:22:51.060] GitHub 更新检查（huajiaodada-dev/freepick）：Failed(message=检查失败：connection closed)
-[2027-01-02 05:22:54.298] 日志已自动上传 GitHub logs/latest.txt（打开APP）
-[2027-01-02 05:22:54.639] 主界面 开始（模式=grab，无障碍已连接，悬浮窗权限=已允许），准备拉起游戏
-[2027-01-02 05:22:54.656] 悬浮窗确保挂载成功（来源=主界面 开始）：已挂载可见，球=true
-[2027-01-02 05:22:54.678] 拉起游戏：模式=grab 查询到渠道包=[com.xjskp.gztv1.hnsc] 选用=com.xjskp.gztv1.hnsc
-[2027-01-02 05:22:54.696] 拉起游戏成功：com.xjskp.gztv1.hnsc（模式=grab）
-[2027-01-02 05:22:54.766] 战斗退出待命（抢环启动/切换）：若在非本模式战斗中，先点左上暂停退出回大厅
+）：若在非本模式战斗中，先点左上暂停退出回大厅
 [2027-01-02 05:22:54.767] 抢环聊天设置此前已成功设置一次，本次启动跳过设置直接监听抢房
 [2027-01-02 05:22:54.768] 抢环识别方案：纯视觉 ML Kit OCR+无障碍点击（不做模板匹配/灰度预处理，不读内存不逆向）
 [2027-01-02 05:22:54.769] 抢环状态机重置（开始运行）难度5-15 连点=false 上限=不限
@@ -1076,3 +1063,15 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 [2027-01-02 05:58:13.278] 更新 APK 下载完成：/storage/emulated/0/Android/data/com.han.freepick/files/update/freepick-update.apk 44194379字节
 [2027-01-02 05:58:40.285] 无障碍服务已连接
 [2027-01-02 06:06:00.582] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 06:06:00.622] 悬浮窗挂载成功（来源=打开APP，applicationContext 持有，看门狗自愈）
+[2027-01-02 06:06:00.696] GitHub 更新检查（huajiaodada-dev/freepick）：Failed(message=检查失败：connection closed)
+[2027-01-02 06:06:04.249] 日志已自动上传 GitHub logs/latest.txt（打开APP）
+[2027-01-02 06:08:01.174] GitHub 更新检查（huajiaodada-dev/freepick）：Latest(tag=v0.6.49)
+[2027-01-02 06:14:00.703] GitHub 更新检查（huajiaodada-dev/freepick）：Failed(message=检查失败：connection closed)
+[2027-01-02 06:16:01.205] GitHub 更新检查（huajiaodada-dev/freepick）：Latest(tag=v0.6.49)
+[2027-01-02 06:19:19.262] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 06:19:19.267] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
+[2027-01-02 06:23:04.498] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 06:23:04.501] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
+[2027-01-02 06:23:58.968] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 06:23:58.970] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
