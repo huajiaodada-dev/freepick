@@ -1,4 +1,4 @@
-版本 v0.6.40 上传时间 2027-01-02 04:59:13 触发 悬浮面板手动
+版本 v0.6.41 上传时间 2027-01-02 05:00:46 触发 打开APP
 ---- freepick-crash.txt 尾部 ----
 [2027-01-02 01:16:15.475] 未捕获异常 thread=main
 java.lang.AbstractMethodError: abstract method "void com.google.android.gms.tasks.OnSuccessListener.onSuccess(java.lang.Object)"
@@ -14,11 +14,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 
 
 ---- freepick-log.txt 尾部 ----
-:54.693] 点卡「多重跃导」坐标(621,1524) 列中心50%屏宽 y=55%屏高 卡牌正中心
-[2027-01-02 04:40:54.694] 调试：状态=选牌界面 需选1 已选0 | 候选：多重跃导P103[标题]@列50%,火焰侵袭P104[标题]@列16% | 已点列：无 | 本局已选：伤害增幅,次级子弹,子弹爆炸,子弹增伤,子弹穿透,干冰弹增伤,跃迁电子,齐射,燃油弹,增伤电子,子弹增幅 | OCR：|要鵬运在新序之中获得弃兵銀骑*400! / 49ns FPS:60 D:1 S5 / 5,7KVeRy / 火焰侵袭 / 燃烧伤害+60% / 120 / 4K / 空泽珲 | 动作：点卡「多重跃导」P103 (621,1524) | 手势：完成「齐射」(205,1524) | 耗时 本轮303ms OCR199ms
-[2027-01-02 04:40:54.743] 本局已选+「多重跃导」：伤害增幅,次级子弹,子弹爆炸,子弹增伤,子弹穿透,干冰弹增伤,跃迁电子,齐射,燃油弹,增伤电子,子弹增幅,多重跃导
-[2027-01-02 04:40:55.048] 动作确认「多重跃导」305ms 后画面已变化
-[2027-01-02 04:40:55.138] 调试：状态=选牌界面 需选1 已选1 | 候选：增伤电子P102[标题]@列83%,多重跃导P103[标题]@列50% | 已点列：50% | 本局已选：伤害增幅,次级子弹,子弹爆炸,子弹增伤,子弹穿透,干冰弹增伤,跃迁电子,齐射,燃油弹,增伤电子,子弹增幅,多重跃导 | OCR：05:30 / ) / 83 / ll 49ms FPS:60 D:l S:5 / 44120 / 在新序之愿中获得弃兵银骑*400! / 10 / 选择技能 | 动作：等待 | 手势：完成「多重跃导」(621,1524) | 耗时 本轮374ms OCR219ms
+ S:5 / 44120 / 在新序之愿中获得弃兵银骑*400! / 10 / 选择技能 | 动作：等待 | 手势：完成「多重跃导」(621,1524) | 耗时 本轮374ms OCR219ms
 [2027-01-02 04:40:55.950] 战斗退出待命（抢错房间打到5级选完技能退出）：若在非本模式战斗中，先点左上暂停退出回大厅
 [2027-01-02 04:40:55.951] 【抢错房间退出】已打到15级且选完技能，难度1不在设定5-15内：暂停退出回频道重抢
 [2027-01-02 04:40:55.951] 调试：抢错房间15级退出难度1 | OCR：05:32 / (X2 / 840/1Ag / 寰球救援一难度1 / - 49ms FPS:58 D;0 S:5 / 120 / 半获得弃兵银骑*400! / 15级 | 动作：暂停退出回频道 | 耗时 本轮353ms OCR223ms
@@ -1053,3 +1049,13 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 [2027-01-02 04:57:59.347] 切到非游戏前台（包名=com.android.launcher）：不自动暂停，保持运行状态等待，切回游戏继续
 [2027-01-02 04:57:59.791] GitHub 更新检查（huajiaodada-dev/freepick）：Latest(tag=v0.6.40)
 [2027-01-02 04:58:35.780] 脚本暂停（悬浮面板 暂停，mode=grab）：状态保留，点悬浮窗继续
+[2027-01-02 04:59:17.208] 日志已自动上传 GitHub logs/latest.txt（悬浮面板手动）
+[2027-01-02 04:59:57.200] 悬浮面板点「返回主界面」，打开脚本 App 主界面
+[2027-01-02 04:59:57.269] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=true
+[2027-01-02 04:59:57.272] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
+[2027-01-02 04:59:57.596] GitHub 更新检查（huajiaodada-dev/freepick）：Failed(message=仓库或 Release 不存在（huajiaodada-dev/freepick）)
+[2027-01-02 04:59:59.844] GitHub 更新检查（huajiaodada-dev/freepick）：Newer(release=Release(tag=v0.6.41, name=v0.6.41, notes=, pageUrl=https://github.com/huajiaodada-dev/freepick/releases/tag/v0.6.41, apkUrl=https://github.com/huajiaodada-dev/freepick/releases/download/v0.6.41/freepick-mvp.apk))
+[2027-01-02 04:59:59.902] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=true
+[2027-01-02 04:59:59.904] 悬浮窗确保挂载成功（来源=打开APP）：已挂载可见，球=true
+[2027-01-02 05:00:12.682] 更新 APK 下载完成：/storage/emulated/0/Android/data/com.han.freepick/files/update/freepick-update.apk 44190283字节
+[2027-01-02 05:00:37.737] 无障碍服务已连接
