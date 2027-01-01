@@ -1,4 +1,4 @@
-版本 v0.6.47 上传时间 2027-01-02 05:47:20 触发 打开APP
+版本 v0.6.48 上传时间 2027-01-02 05:48:02 触发 打开APP
 ---- freepick-crash.txt 尾部 ----
 [2027-01-02 01:16:15.475] 未捕获异常 thread=main
 java.lang.AbstractMethodError: abstract method "void com.google.android.gms.tasks.OnSuccessListener.onSuccess(java.lang.Object)"
@@ -14,9 +14,7 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 
 
 ---- freepick-log.txt 尾部 ----
- 本轮335ms OCR196ms
-[2027-01-02 05:15:10.056] 抢环大厅聊天图标固定坐标直接点进招募(1165,1330)第3次
-[2027-01-02 05:15:10.057] 调试：抢环[TO_CHANNEL] 已进房0次 完成0局 最近抢到难度- 设定难度5-15 | OCR：(94 / 「缘幽诺的先锋 / 武装降临 / 钻石大廈 / 先锋宝藏 / 限时礼包 / 3092 (CA21.67万 / |缘花樣 | 动作：大厅点聊天图标直接进招募频道 | 耗时 本轮329ms OCR183ms
+最近抢到难度- 设定难度5-15 | OCR：(94 / 「缘幽诺的先锋 / 武装降临 / 钻石大廈 / 先锋宝藏 / 限时礼包 / 3092 (CA21.67万 / |缘花樣 | 动作：大厅点聊天图标直接进招募频道 | 耗时 本轮329ms OCR183ms
 [2027-01-02 05:15:10.931] 动作确认「大厅聊天图标」809ms 后画面已变化
 [2027-01-02 05:15:10.991] 抢环仍在聊天设置页，再点右上X(1116,720)第3/5次
 [2027-01-02 05:15:10.993] 调试：抢环[TO_CHANNEL] 已进房0次 完成0局 最近抢到难度- 设定难度5-15 | OCR：94 / F幽诺的先锋自 / 钻石 / 先锋 / 限时? / 商城 / |缘十花椒 / 愿中获得弃兵很骑*240! | 动作：关闭聊天设置回频道 | 耗时 本轮328ms OCR202ms
@@ -1076,3 +1074,5 @@ java.lang.AbstractMethodError: abstract method "void com.google.android.gms.task
 [2027-01-02 05:46:17.642] 悬浮面板右上角✕ 点✕彻底关闭：已停止运行、移除悬浮窗、移除任务
 [2027-01-02 05:46:22.630] 日志已自动上传 GitHub logs/latest.txt（停止时）
 [2027-01-02 05:47:20.675] 打开APP/回前台自检：悬浮窗权限=已允许 无障碍系统已开启=true 服务已绑定=true 运行中=false
+[2027-01-02 05:47:20.698] 悬浮窗挂载成功（来源=打开APP，applicationContext 持有，看门狗自愈）
+[2027-01-02 05:47:24.262] 日志已自动上传 GitHub logs/latest.txt（打开APP）
